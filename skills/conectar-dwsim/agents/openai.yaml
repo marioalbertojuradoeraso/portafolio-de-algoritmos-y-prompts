@@ -1,0 +1,4 @@
+interface:
+  display_name: "Conectar DWSIM"
+  short_description: "Instalar DWSIM MCP y probar una simulación"
+  default_prompt: "Usa $conectar-dwsim para instalar DWSIM MCP y comprobar el ejemplo de agua."
